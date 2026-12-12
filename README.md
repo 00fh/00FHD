@@ -14,8 +14,7 @@ Add `https://00fh.github.io/00FHD/` in Irisin.
   `Packages.xz` and `Release`, and publishes the site to GitHub Pages.
   Never commit those indexes or `_site/`.
 - `depictions/<package id>/` holds a package's depiction, icon and
-  banner; `images/` holds package icons pushed from Luros's distribution
-  page. `sileo-featured.json` lists the banners Irisin shows at the top
-  of the source; `CydiaIcon.png`, when present, is the source's icon.
+  banner; `sileo-featured.json` the banners Irisin shows at the top of the
+  source; `CydiaIcon.png`, when present, the source's icon.
 
 Pages may serve the previous index for up to ten minutes after a push.

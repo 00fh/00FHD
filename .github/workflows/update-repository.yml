@@ -8,7 +8,6 @@ on:
       - ".github/workflows/update-repository.yml"
       - "debs/**"
       - "depictions/**"
-      - "images/**"
       - "scripts/update-repository.sh"
       - "CydiaIcon.png"
       - "index.html"
